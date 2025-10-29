@@ -1,0 +1,2 @@
+alert("hello!"); // this would create a popup message , and everytime the browser reloads, it would pop up.
+prompt("Enter you pin:");  //this pop us not only with just message but also takes input from the user. can take input without message too.

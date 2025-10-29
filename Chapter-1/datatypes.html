@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datatype</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 18px;
+            text-align: left;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+    <script src="datatypes.js"></script>
+
+    <h2>Key Differences Between BigInt and Symbol</h2>
+    <table>
+        <tr>
+            <th>Feature</th>
+            <th>BigInt</th>
+            <th>Symbol</th>
+        </tr>
+        <tr>
+            <td>Type</td>
+            <td>Primitive</td>
+            <td>Primitive</td>
+        </tr>
+        <tr>
+            <td>Purpose</td>
+            <td>Store large integers</td>
+            <td>Create unique identifiers</td>
+        </tr>
+        <tr>
+            <td>Creation</td>
+            <td><code>123n</code> or <code>BigInt(123)</code></td>
+            <td><code>Symbol("desc")</code> or <code>Symbol.for("desc")</code></td>
+        </tr>
+        <tr>
+            <td>Mutability</td>
+            <td>Immutable</td>
+            <td>Immutable</td>
+        </tr>
+        <tr>
+            <td>Comparisons</td>
+            <td>Works like numbers</td>
+            <td>Every <code>Symbol()</code> is unique unless created with <code>Symbol.for()</code></td>
+        </tr>
+    </table>
+</body>
+</html>
